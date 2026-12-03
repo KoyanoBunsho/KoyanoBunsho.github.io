@@ -25,7 +25,7 @@
     "jquery": "3.7.1",
     "jsdom": "27.4.0",
     "leaflet": "1.9.4",
-    "leaflet.markercluster": "1.5.3",
+    "leaflet.markercluster": "2.0.0",
     "magnific-popup": "1.2.0",
     "terser": "5.51.2"
   },
